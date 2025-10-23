@@ -1,0 +1,4 @@
+-r base.txt
+xgboost>=1.7.0
+lightgbm>=4.0.0
+transformers>=4.30.0

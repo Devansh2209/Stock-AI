@@ -1,0 +1,96 @@
+{
+  "etf_SPY": {
+    "stocks": [
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "GOOGL",
+      "GOOG",
+      "TSLA",
+      "BRK-B",
+      "UNH",
+      "JNJ",
+      "XOM",
+      "JPM",
+      "V",
+      "NVDA",
+      "PG",
+      "HD",
+      "CVX",
+      "LLY",
+      "MA",
+      "ABBV",
+      "MRK"
+    ],
+    "description": "S&P 500",
+    "count": 20
+  },
+  "etf_QQQ": {
+    "stocks": [
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "GOOGL",
+      "GOOG",
+      "TSLA",
+      "NVDA",
+      "META",
+      "AVGO",
+      "PEP",
+      "COST",
+      "TMUS",
+      "CSCO",
+      "ADBE",
+      "TXN",
+      "CMCSA",
+      "AMGN",
+      "HON",
+      "NFLX",
+      "QCOM"
+    ],
+    "description": "NASDAQ 100",
+    "count": 20
+  },
+  "etf_DIA": {
+    "stocks": [
+      "UNH",
+      "GS",
+      "MSFT",
+      "HD",
+      "AMGN",
+      "CAT",
+      "MCD",
+      "V",
+      "HON",
+      "CRM",
+      "TRV",
+      "BA",
+      "JPM",
+      "AXP",
+      "IBM",
+      "JNJ",
+      "PG",
+      "DIS",
+      "WMT",
+      "CVX"
+    ],
+    "description": "Dow Jones",
+    "count": 20
+  },
+  "popular_individual": {
+    "stocks": [
+      "TSLA",
+      "NVDA",
+      "AMD",
+      "MRNA",
+      "SHOP",
+      "NET",
+      "SNOW",
+      "DDOG",
+      "CRWD",
+      "ZS"
+    ],
+    "description": "Popular Individual Stocks",
+    "count": 10
+  }
+}

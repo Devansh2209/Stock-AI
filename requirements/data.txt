@@ -1,0 +1,6 @@
+-r base.txt
+alpha-vantage>=2.3.0
+pandas-datareader>=0.10.0
+tweepy>=4.14.0
+praw>=7.7.0
+newsapi-python>=0.2.0

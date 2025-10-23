@@ -1,0 +1,38 @@
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# API keys and secrets
+*_key.txt
+*_token.txt
+secrets.json
+config_secret.yaml
+
+# Database files
+*.db
+*.sqlite
+*.db-journal
+
+# Logs
+logs/
+*.log
+
+# Model checkpoints
+saved_models/
+checkpoints/
+*.pth
+*.pt
+
+# PyCache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
